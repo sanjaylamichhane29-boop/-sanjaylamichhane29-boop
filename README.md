@@ -3,7 +3,9 @@
 
 # Hi, I'm Sanjay Lamichhane 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Aspiring+Web+Developer;PHP+%7C+MySQL+Developer;Learning+and+Building+Every+Day;Welcome+to+My+GitHub+Profile!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Python+Programming+Learner;PHP+%7C+MySQL+Developer;Learning+and+Building+Every+Day" />
+
+
 
 ### 💻 Aspiring Web Developer | Student | Tech Enthusiast
 
@@ -13,15 +15,16 @@
 
 ---
 
+
 ## 👨‍💻 About Me
 
-Hello! I'm **Sanjay Lamichhane**, an aspiring web developer passionate about learning programming and creating useful applications.
+Hello! I'm **Sanjay Lamichhane**, an aspiring developer passionate about programming and technology.
 
-- 🌱 Currently learning web development.
-- 💻 Interested in frontend and backend development.
+- 🌱 Currently learning Python Programming.
+- 💻 Interested in web development and software development.
 - 🗄️ Learning database management with MySQL.
-- 🚀 Improving my programming skills through practical projects.
-- 🎯 Goal: Become a skilled and professional developer.
+- 🚀 Building projects and improving my coding skills.
+- 🎯 Goal: Become a skilled professional developer.
 
 ---
 
@@ -33,6 +36,7 @@ Hello! I'm **Sanjay Lamichhane**, an aspiring web developer passionate about lea
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 </div>
 
